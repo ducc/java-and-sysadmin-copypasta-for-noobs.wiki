@@ -1,4 +1,4 @@
-I spent a while writing this out, so please give it a read and try this out. You'll thank me soon!
+I spent a while writing this out, so please give it a read and try this instead of using static for everything. You'll thank me soon!
 
 # Explenations
 
