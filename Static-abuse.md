@@ -15,11 +15,11 @@ for explaining the basics when you are just stating out with java. He does miss 
 
 ### About constructors:
 - The content inside of the constructor is called when you instantiate the class. For example, you could make it run `System.out.println("hello");` in the constructor and it would run as soon as that new class is instantiated.
-- Inside of the parameters of the constructor (parameters are what is inside of the `()`), you can add dependencies. This is known as dependency injection. A use for this would be to inject a class as a dependancy, and then you can access all the public methods and variables that you want from the dependancy.
+- Inside of the parameters of the constructor (parameters are what is inside of the `()`), you can add dependencies. This is known as dependency injection. A use for this would be to inject a class as a dependency, and then you can access all the public methods and variables that you want from the dependency.
 
 # Basic tutorial
 
-First, you want to make the new class with a constructor, injecting the dependancy of the Main class.
+First, you want to make the new class with a constructor, injecting the dependency of the Main class.
 In this instance, we are going to use MyOtherClass as your new class, and MyMainClass as the class you want to get the methods & variables from.
 
 In a bukkit situation, your Main class is the class that extends JavaPlugin. Note, 'dependency injection' can be used for any class, not just your Main class :)
@@ -60,12 +60,12 @@ If you're doing this in the class you are injecting, you can use the 'this' oper
 new MyOtherClass(this);
 ````
 
-You can of course assign this to a variable for use else where, e.g.
+You can of course assign this to a variable for use elsewhere, e.g.
 ````
 private MyOtherClass myOtherClass = new MyOtherClass(this);
 ````
 
-# Cool advise for Bukkit implementations
+# Cool advice for Bukkit implementations
 
 With Bukkit, you should be using your onEnable method! An example of this:
 
