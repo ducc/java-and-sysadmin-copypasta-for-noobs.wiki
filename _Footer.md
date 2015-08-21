@@ -1,0 +1,1 @@
+Have something to add? Submit a [new issue](https://github.com/SpongyBacon/Java-copypasta-for-noobs/issues/new)!
