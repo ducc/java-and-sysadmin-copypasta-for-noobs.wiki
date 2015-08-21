@@ -81,5 +81,3 @@ public MyMainClass extends JavaPlugin {
 
 }
 ````
-
-Good luck! If you need help, add me on skype: joepwnsall1
