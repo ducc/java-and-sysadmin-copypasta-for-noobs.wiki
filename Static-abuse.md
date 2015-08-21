@@ -1,7 +1,5 @@
 I spent a while writing this out, so please give it a read and try this instead of using static for everything. You'll thank me soon!
 
-i em joe nd i need dis 2tuorial 2 kode in javaz
-
 # Explenations
 
 ### Why shouldn't you be using static?
