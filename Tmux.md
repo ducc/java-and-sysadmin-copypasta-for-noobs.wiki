@@ -27,8 +27,8 @@ Exiting a tmux session:
 ````
 
 Opening an existing tmux session:
-0. `tmux ls`- this lists all the existing tmux sessions. Grab your id from here.
-0. `tmux attach -t <id>` - this opens your session.
+* `tmux ls`- this lists all the existing tmux sessions. Grab your id from here.
+* `tmux attach -t <id>` - this opens your session.
 
 ### Advanced usage
 
