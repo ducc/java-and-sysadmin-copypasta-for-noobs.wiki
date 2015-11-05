@@ -1,6 +1,6 @@
 I spent a while writing this out, so please give it a read and try this instead of using static for everything. You'll thank me soon!
 
-# Explenations
+# Explanations
 
 ### Why shouldn't you be using static?
 Static is not evil, however you are using it wrong. This is known as 'static abuse'.
@@ -22,7 +22,7 @@ for explaining the basics when you are just stating out with java. He does miss 
 First, you want to make the new class with a constructor, injecting the dependency of the Main class.
 In this instance, we are going to use MyOtherClass as your new class, and MyMainClass as the class you want to get the methods & variables from.
 
-In a bukkit situation, your Main class is the class that extends JavaPlugin. Note, 'dependency injection' can be used for any class, not just your Main class :)
+In a Bukkit situation, your Main class is the class that extends JavaPlugin. Note, 'dependency injection' can be used for any class, not just your Main class :)
 
 ````
 public class MyOtherClass { // just declaring the new class.
