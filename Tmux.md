@@ -7,11 +7,11 @@ https://www.google.co.uk/search?&q=tmux&tbm=isch
 # How do I use tmux?
 tmux isn't as simple for beginners as it may seem.
 
-With these usages, I may refer to 'command'. This means the `ctrl + c` that you must do for some tmux commands.
+With these usages, I may refer to 'command'. This means the `ctrl + b` that you must do for some tmux commands.
 
-To use this, simply press and hold down the `ctrl` key and the `c` key at the same time. Then, **LET GO** of both keys, and input your command arguments, then press enter.
+To use this, simply press and hold down the `ctrl` key and the `b` key at the same time. Then, **LET GO** of both keys, and input your command arguments, then press enter.
 
-Example usage: `ctrl + c, d`. That is pressing ctrl and c, then letting go, and pressing the d key. After this, press enter.
+Example usage: `ctrl + b, d`. That is pressing ctrl and b, then letting go, and pressing the d key. After this, press enter.
 
 ### Basic usage
 
