@@ -24,7 +24,7 @@ In this instance, we are going to use MyOtherClass as your new class, and MyMain
 
 In a Bukkit situation, your Main class is the class that extends JavaPlugin. Note, 'dependency injection' can be used for any class, not just your Main class :)
 
-````
+```java
 public class MyOtherClass { // just declaring the new class.
 
   private MyMainClass myMainClass; // creating a variable for the main class that we can use for accessing methods & variables in that class.
@@ -34,42 +34,42 @@ public class MyOtherClass { // just declaring the new class.
   }
 
 }
-````
+```
 
 **you can use the same variable name, and then refer to it with the 'this' operator, however it's good to keep it simple whilst you are learning!*
 
 Once the constructor has been made, you can access all the public methods & variables just by doing...
-````
+```java
 myMainClass.myMethod();
-````
+```
 
 Now to get this to actually work, you want to be using the 'new' operator to create a new instance of that class. I would advise that you do this in your Main class.
 
 An example of this is...
-````
+```java
 new MyOtherClass();
-````
+```
 
 Now that doesn't line up with the injected dependencies, so we have to add those into the parameters of our new instance. You do this like...
-````
+```java
 new MyOtherClass(myMainClassVariable);
-````
+```
 
 If you're doing this in the class you are injecting, you can use the 'this' operator to refer to the class that you are in...
-````
+```java
 new MyOtherClass(this);
-````
+```
 
 You can of course assign this to a variable for use elsewhere, e.g.
-````
+```java
 private MyOtherClass myOtherClass = new MyOtherClass(this);
-````
+```
 
 # Cool advice for Bukkit implementations
 
 With Bukkit, you should be using your onEnable method! An example of this:
 
-````
+```java
 public MyMainClass extends JavaPlugin {
 
   private MyOtherClass myOtherClass;
@@ -80,4 +80,4 @@ public MyMainClass extends JavaPlugin {
   }
 
 }
-````
+```
