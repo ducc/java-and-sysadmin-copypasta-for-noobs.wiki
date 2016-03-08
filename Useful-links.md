@@ -1,4 +1,3 @@
-# Useful links
 A collection of really useful links for learning programming stuff.
 
 ### Java basics
